@@ -53,6 +53,6 @@ The data is the NBT that is to be applied to the mob.
 
 A `SummoningInfo` can also have a `Mutator`. A Mutator is a way for the script author to have more control over the conditions under which certain summons can be performed.\
 Mutators consume a `SummoningAttempt` object, as seen in the full example script above.\
-Setting the attempt's `success` property to `false` will prevent the summoning from starting, and no items will be consumed.
-Setting the attempt's `message` property will change the message that is displayed to the user, whether it succeeds or not.
+Setting the attempt's `success` property to `false` will prevent the summoning from starting, and no items will be consumed.\
+Setting the attempt's `message` property will change the message that is displayed to the user, whether it succeeds or not.\
 
